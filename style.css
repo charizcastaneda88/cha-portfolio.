@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+}
+
+.hero {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #aaa7a3;
+    background-image:
+
+          radial-gradient(ellipse, #1716 0 12%, transparent 13%);
+          radial-gradient(ellipse, #242220 0 15%, transparent 16%);
+          linear-gradient(135deg, #77736f, #b9b5b0);
+    background-size: 100px 90px, 150px 130px, cover;     
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+
+}
+
+
+.navbar {
+    width: 68%;
+    min-height: 65px;
+    margin-top: 48px;
+    background: white;
+    display: flex; 
+    align items: center;
+    justify-content:  space-around;
+
+}
+
