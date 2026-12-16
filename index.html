@@ -1,28 +1,385 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+   
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Chariz Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <section class ="hero" id="home">
+    
 
         <nav class="navbar">
              <a href="#home">Home</a>
              <a href="#about">About</a>
+             <a href="#favorites">Favorites</a>
              <a href="#interest">Interest</a>
+             <a href="#gallery">Gallery</a>
              <a href="#contact">Contact</a>
-
         </nav>
 
-        <div class="hero-content">
+         <section class ="hero" id="home">
+             <div class="hero-content"> </div>
             <h2 class="my-text">my</h2>
             <h1 class="portfolio-text">PORTFOLIO</h1>
         </div>
-
-
     </section>
     
+     <section class="about-section" id="about">
+       <div class="about-overlay"></div>
+
+       <div class="about-left">
+       <h1>About</h1>
+       <div class="about-me-line">
+             <span class="heart">♡</span>
+             <span>me!</span>
+         </div>
+       </div>
+
+       <div class="about-right">
+           <h2>Hola!</h2>
+
+        <div class="about-card">
+               <p>
+                    I'm Chariz Castaneda, a 19-year-old student
+                    born on December 30, 2006, currently taking
+                    Bachelor of Science in Information Technology
+                    (BSIT 2B) at Cavite State University - Silang
+                    Campus. I enjoy expressing my creativity through
+                    different things, especially editing videos
+                    and taking pictures. I love capturing moments,
+                    exploring creative ideas, and turning simple
+                    memories into something special. Welcome to my little space! Here, you'll get
+                    to know more about me, my interests, and the
+                    things I love doing. ♡
+                </p>
+
+        </div>
+   </div>
+     </section>
+
+    <section class="favorites-section" id="favorites">
+
+    <div class="favorites-slider">
+       <div class="favorites-track" id="favoritesTrack">
+
+                 <div class="favorite-slide color-slide">
+
+                    <div class="interest-title favorite-heading">
+                        <span class="my-fav">my fave</span>
+                        <h1>color</h1>
+                    </div>
+
+                    <div class="color-display">
+                        <div class="color-circle color-one"></div>
+                        <div class="color-circle color-two"></div>
+                        <div class="color-circle color-three"></div>
+                    </div>
+                </div>
+
+
+          <div class="favorite-slide food-slide">
+
+                    <div class="interest-title favorite-heading">
+                        <span class="my-fav">my fave</span>
+                        <h1>food</h1>
+                    </div>
+
+                     <div class="food-grid">
+
+                      <div class="food-item">
+                        <img src="fries.jpg" alt="French Fries">
+                        <span>French Fries</span>
+                    </div>
+
+                    <div class="food-item">
+                        <img src="pizza.jpg" alt="Ham and Cheese Pizza">
+                        <span>Ham & Cheese Pizza</span>
+                    </div>
+
+                    <div class="food-item">
+                        <img src="takoyaki.jpg" alt="Takoyaki">
+                        <span>Takoyaki</span>
+                    </div>
+
+                    <div class="food-item">
+                        <img src="icecream.jpg" alt="Ice Cream">
+                        <span>Ice Cream</span>
+                    </div>
+
+                    <div class="food-item">
+                        <img src="ensaymada.jpg" alt="Ensaymada">
+                        <span>Ensaymada</span>
+                    </div>
+
+                    <div class="food-item">
+                        <img src="donut.jpg" alt="Donut">
+                        <span>Donut</span>
+                    </div>
+
+                </div>
+            </div>
+
+       <div class="favorite-slide hobby-slide">
+
+
+ <div class="interest-title favorite-heading">
+                        <span class="my-fav">my fave</span>
+                        <h1>hobby</h1>
+                    </div>
+
+                <div class="hobby-content">
+                    <div class="hobby-decoration">♡</div>
+                  <div class="hobby-list">
+                    <span>Watching Movies</span>
+                    <span>Calligraphy</span>
+                    <span>Listening to Music</span>
+                    <span>Sleeping</span>
+                    <span>Watching Citylights</span>   
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="favorites-buttons">
+        <button type="button" id="favoritesPrev">←</button>
+        <span id="favoritesPage">01 / 03</span>
+        <button type="button" id="favoritesNext">→</button>
+    </div>
+
+</section>
+            
+<section class="music-section interest-section" id="interest">
+
+    <div class="interest-slider" id="interestSlider">
+        <div class="interest-slide">
+        <div class="interest-title">
+    <span class="my-fav">my fave</span>
+    <h1>music</h1>
+</div>
+        <div class="music-container">
+
+            <div class="album-carousel" id="albumCarousel">
+            </div>
+
+            <div class="music-controls">
+
+                <button id="prevBtn">◀◀</button>
+                <button id="playBtn">▶</button>
+                <button id="nextBtn">▶▶</button>
+
+                <div class="now-playing">
+                    <img id="currentCover" src="cover1.jpg" alt="Album Cover">
+
+                    <div>
+                        <h3 id="songTitle">Song Title</h3>
+                        <p id="artistName">Artist Name</p>
+                    </div>
+                </div>
+
+
+<div class="music-extra">
+    <button id="favoriteBtn" title="Add to Favorites">♡</button>
+    <button id="musicListBtn" title="Music List">☷</button>
+    <span>♫</span>
+</div>
+
+<div class="playlist-panel" id="playlistPanel">
+    <div class="playlist-header">
+        <h2>My Playlist ♡</h2>
+        <button id="closePlaylist">×</button>
+    </div>
+    <div id="playlistSongs"></div>
+</div>
+
+
+            </div>
+
+            <audio id="audioPlayer"></audio>
+
+        </div>
+
+        </div>
+
+        <div class="interest-slide movie-section" id="movies">
+    <div class="interest-title">
+        <span class="my-fav">my fave</span>
+        <h1>movie</h1>
+    </div>
+
+    <div class="music-container">
+
+        <div class="album-carousel" id="movieCarousel"></div>
+
+        <div class="movie-controls">
+            <button id="moviePrevBtn">◀◀</button>
+            <button id="movieNextBtn">▶▶</button>
+        </div>
+
+    </div>
+
+        </div>
+    </div>
+
+    <div class="interest-buttons">
+        <button type="button" id="interestPrev">←</button>
+        <span id="interestPage">01 / 02</span>
+        <button type="button" id="interestNext">→</button>
+    </div>
+
+</section>
+
+<section class="gallery-section" id="gallery">
+
+    <div class="gallery-slider" id="gallerySlider">
+
+        <div class="gallery-slide">
+
+            <div class="interest-title gallery-title">
+                <span class="my-fav">webinar</span>
+                <h1>certificates</h1>
+            </div>
+
+            <div class="certificate-list">
+
+                <div class="certificate-card">
+                    <div class="certificate-info">
+                        <h2>Topic 1: The DNA of Software: Classes and Objects</h2>
+                        <p>Certificate ID: UWP-2026-AUTMAJTB</p>
+                    </div>
+                    <a href="certificates/certificate1.pdf" target="_blank" rel="noopener">
+                        View Certificate
+                    </a>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-info">
+                        <h2>Topic 2: Data Security Starts Here: The Power of Encapsulation</h2>
+                        <p>Certificate ID: UWP-2026-3CYBWZJM</p>
+                    </div>
+                    <a href="certificates/certificate2.pdf" target="_blank" rel="noopener">
+                        View Certificate
+                    </a>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-info">
+                        <h2>Topic 3: Code Reuse Made Easy: Exploring Inheritance in OOP</h2>
+                        <p>Certificate ID: UWP-2026-T7PZFLXY</p>
+                    </div>
+                    <a href="certificates/certificate3.pdf" target="_blank" rel="noopener">
+                        View Certificate
+                    </a>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-info">
+                        <h2>Topic 4: Write Once, Adapt Everywhere: Understanding Polymorphism</h2>
+                        <p>Certificate ID: UWP-2026-TAITV9TX</p>
+                    </div>
+                    <a href="certificates/certificate4.pdf" target="_blank" rel="noopener">View Certificatem</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-slide artwork-slide">
+
+            <div class="interest-title gallery-title">
+                <span class="my-fav">my</span>
+                <h1>artworks</h1>
+            </div>
+
+            <div class="artwork-grid">
+
+                <button class="artwork-card" data-image="artworks/artwork1.png">
+                    <img src="artworks/artwork1.png" alt="Artwork 1">
+                </button>
+
+                <button class="artwork-card" data-image="artworks/artwork2.png">
+                    <img src="artworks/artwork2.png" alt="Artwork 2">
+                </button>
+
+                <button class="artwork-card" data-image="artworks/artwork3.png">
+                    <img src="artworks/artwork3.png" alt="Artwork 3">
+                </button>
+
+                <button class="artwork-card" data-image="artworks/artwork4.png">
+                    <img src="artworks/artwork4.png" alt="Artwork 4">
+                </button>
+
+                <button class="artwork-card" data-image="artworks/artwork5.png">
+                    <img src="artworks/artwork5.png" alt="Artwork 5">
+                </button>
+
+                <button class="artwork-card" data-image="artworks/artwork6.png">
+                    <img src="artworks/artwork6.png" alt="Artwork 6">
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="artwork-modal" id="artworkModal">
+        <button type="button" id="closeArtwork" class="close-artwork">×</button>
+        <img id="artworkModalImage" src="" alt="Selected Artwork">
+    </div>
+
+    <div class="gallery-buttons">
+        <button type="button" id="galleryPrev">←</button>
+        <span id="galleryPage">01 / 02</span>
+        <button type="button" id="galleryNext">→</button>
+    </div>
+
+</section>
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-content">
+
+        <div class="contact-title">
+            <span>let's</span>
+            <h1>connect!</h1>
+        </div>
+
+        <p>Find me on my socials ♡</p>
+
+        <div class="contact-links">
+
+            <a href="https://www.facebook.com/chfxei"
+               target="_blank" rel="noopener">
+                <span>♡</span>
+                Facebook
+            </a>
+
+            <a href="https://www.instagram.com/chfxei/"
+               target="_blank" rel="noopener">
+                <span>♡</span>
+                Instagram
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+      <script src="script.js"></script>
+
+
 </body>
 </html>
